@@ -17,7 +17,7 @@ def get_mask_card_number(card_number: str) -> str:
 
 def get_mask_account(account_number: str) -> str:
     """Вернуть маску номера банковского счета."""
-    if len(account_number) < 4:
+    if len(account_number) != 20:
         logger.error("Номер счета должен содержать не менее 4 символов")
         raise ValueError("Номер счета должен содержать не менее 4 символов")
     logger.info("номер счета успешно обработан")

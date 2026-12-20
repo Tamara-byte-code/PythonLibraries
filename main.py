@@ -1,10 +1,8 @@
-from src.external_api import convert_data
-from src.utils import open_json
+from src.masks import get_mask_account
+from src.reader_csv_excel import read_excel
 
 if __name__ == "__main__":
+    # read_csv('data/transactions.csv')
+    get_mask_account('123456789')
 
-    d = open_json(r"C:\Users\user\PycharmProjects\PythonLibraries\data\operations.json")
-    print(d)
-    for i in d[:2]:
-        s = convert_data(i)
-        print(s)
+    print(read_excel("data/transactions_excel.xlsx"))
